@@ -1,0 +1,129 @@
+.App {
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  color: #333;
+}
+
+.todo-form {
+  margin-bottom: 20px;
+}
+
+.todo-form input {
+  padding: 10px;
+  margin-right: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.todo-form button {
+  padding: 10px 15px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.todo-form button:hover {
+  background-color: #218838;
+}
+
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.todo-item {
+  background-color: #f9f9f9;
+  border: 1px solid #eee;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  width: 80%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.todo-item h3 {
+  margin: 0 0 5px 0;
+  color: #007bff;
+}
+
+.todo-item p {
+  margin: 0 0 10px 0;
+  color: #555;
+}
+
+.todo-item button {
+  margin-right: 10px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.todo-item button:nth-of-type(1) {
+  background-color: #007bff;
+  color: white;
+}
+
+.todo-item button:nth-of-type(1):hover {
+  background-color: #0056b3;
+}
+
+.todo-item button:nth-of-type(2) {
+  background-color: #ffc107;
+  color: #333;
+}
+
+.todo-item button:nth-of-type(2):hover {
+  background-color: #e0a800;
+}
+
+.todo-item button:nth-of-type(3) {
+  background-color: #dc3545;
+  color: white;
+}
+
+.todo-item button:nth-of-type(3):hover {
+  background-color: #c82333;
+}
+
+.edit-form input {
+  padding: 8px;
+  margin-right: 5px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.edit-form button {
+  padding: 8px 12px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.edit-form button:nth-of-type(1) {
+  background-color: #28a745;
+  color: white;
+}
+
+.edit-form button:nth-of-type(1):hover {
+  background-color: #218838;
+}
+
+.edit-form button:nth-of-type(2) {
+  background-color: #6c757d;
+  color: white;
+}
+
+.edit-form button:nth-of-type(2):hover {
+  background-color: #5a6268;
+}
